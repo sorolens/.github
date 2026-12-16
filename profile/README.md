@@ -7,7 +7,7 @@ We build open-source tools for teams running Soroban contracts on Stellar. Use t
 | What do you need to do? | Start here |
 | --- | --- |
 | Track events, invocation health and storage expiry | [Sorolens](https://github.com/sorolens/sorolens) includes the indexer, REST API, dashboard and on-chain watchdog. |
-| Query contract history from a JavaScript or TypeScript app | [Sorolens SDK](https://github.com/sorolens/sorolens-sdk) provides a typed client for the Sorolens API. |
+| Query contract history from a JavaScript or TypeScript app | The [TypeScript SDK](https://github.com/sorolens/sorolens/tree/main/packages/typescript-sdk) includes a typed client, polling and an offline mock for tests. |
 | Inspect contract data from a terminal | [Sorolens CLI](https://github.com/sorolens/sorolens/tree/main/cli) lets you query the API from the command line. |
 | Find out which event readers an upgrade could break | [Soroban Event Replay](https://github.com/sorolens/soroban-event-replay) checks the fields each reader uses against Rust SDK snapshots or Stellar Testnet captures. |
 | Check that a transfer matches the balance changes on both sides | [Stellar Balance Witness](https://github.com/sorolens/stellar-balance-witness) compares token events with account and trustline changes in transaction metadata. |
